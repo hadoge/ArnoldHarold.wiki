@@ -1,4 +1,3 @@
 # Arnold & Harold 
--
 
 "Arnold & Harold" it's a short animated film where two old men argue through a telephone about the actual society.
