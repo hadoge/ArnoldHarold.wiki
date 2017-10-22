@@ -8,7 +8,7 @@
 
 Both characters, (Arnold and Harold) have almost the same appearence, but they can be recognized by their nose, hair and clothing.
 
-![](https://github.com/hadoge/Arnold-Harold/blob/develop/WikiResources/concept_AH_def.jpg)
+![](https://github.com/hadoge/Arnold-Harold/blob/develop/WikiResources/concept_AH_info_def.jpg)
 
 
 ### Script
