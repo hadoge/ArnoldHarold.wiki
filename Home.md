@@ -13,10 +13,3 @@ Both characters, (Arnold and Harold) have almost the same appearence, but they c
 Some dress designs :
 
 ![](https://github.com/hadoge/Arnold-Harold/blob/develop/WikiResources/concept_clothing.jpg)
-
-
-### Script
-
-
-
-### Technical Script
