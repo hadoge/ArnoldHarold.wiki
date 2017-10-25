@@ -31,11 +31,9 @@
 | **Escena 4** | **INT. SALÓN, CASA DE ARNOLD - NOCHE** | - | - |
 | 4.1 | - |  |**Arnold** : *Ahá...eh...claro.* |
 | **Escena 5** | **INT. SALÓN, CASA DE HAROLD - NOCHE** | - | - | 
-| 5.1 | - | Harold deja el teléfono descolgado encima de la mesa, se
-levanta del sofá y se dirige hacia la ventana. | - |
+| 5.1 | - | Harold deja el teléfono descolgado encima de la mesa, selevanta del sofá y se dirige hacia la ventana. | - |
 | **Escena 6** | **INT. SALÓN, CASA DE ARNOLD - NOCHE** | - | - | 
 | 6.1 | - | Arnold no parecia muy atento a la conversacion telefonica  | **Arnold** : *Harold? Estás ahí?* |
 | 6.2 | - | Arnold esboza una sonrisa y se re acomoda en el asiento | - |
-| 6.3 | - | Acto seguido, Arnold deja el teléfono
-descolgado sobre la mesa, mientras que silba una melodía. | 
+| 6.3 | - | Acto seguido, Arnold deja el teléfono descolgado sobre la mesa, mientras que silba una melodía. | 
 | **Escena 7** | **INT. SALÓN, CASA DE HAROLD - NOCHE** | - | - | 
