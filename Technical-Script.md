@@ -26,9 +26,8 @@
 | 014 | - |  | **Harold** : *Da​ ​gracias​ ​que​ ​ellos​ ​te​ ​soportan​ ​a​ ​ti,​ ​Arnold.​ ​Tienes​ ​que  cambiar​ ​tu​ ​forma​ ​de​ ​ver​ ​las​ ​cosas.​ ​No​ ​todo​ ​es​ ​tan​ ​malo  como​ ​piensas…​ ​Ademas,​ ​solo​ ​son​ ​críos​ ​Arnold.​ ​No...* |
 | **FIN DEL MONTAJE TELEFÓNICO** | - | - | 
 | **Escena 3** | **INT.​ ​SALÓN,​ ​CASA​ ​DE​ ​HAROLD​ ​-​ ​NOCHE**| - | - |
-| 3.1 | - |Se​ ​escuchan​ ​ruidos​ ​y​ ​risas​ ​que​ ​provienen​ ​de​ ​fuera y Harold mira hacia la ventana un poco mosqueado. | **Harold** : *...No​ ​podemos​ ​culparlos​ ​por​ ​ser​ ​jóvenes​ ​risueños​ ​que​ ​solo  buscan​ ​divertirse!...* |
-| 3.2 | - |Los ruidos y las risas incrementan. Harold gira la cabeza
-dirigiendo la mirada a la ventana a la vez que frunce el ceño.  | **Harold** : *Arnold, me disculpas un momento?*|
+| 3.1 | - |Se​ ​escuchan​ ​ruidos​ ​y​ ​risas​ ​que​ ​provienen​ ​de​ ​fuera y Harold mira hacia la ventana un poco mosqueado.| **Harold** : *...No​ ​podemos​ ​culparlos​ ​por​ ​ser​ ​jóvenes​ ​risueños​ ​que​ ​solo  buscan​ ​divertirse!...* |
+| 3.2 | - |Los ruidos y las risas incrementan. Harold gira la cabeza dirigiendo la mirada a la ventana a la vez que frunce el ceño. | **Harold** : *Arnold, me disculpas un momento?* |
 | **Escena 4** | **INT. SALÓN, CASA DE ARNOLD - NOCHE** | - | - |
 | 4.1 | - |  |**Arnold** : *Ahá...eh...claro.* |
 | **Escena 5** | **INT. SALÓN, CASA DE HAROLD - NOCHE** | - | - | 
