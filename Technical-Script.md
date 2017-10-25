@@ -34,6 +34,11 @@
 | 5.1 | - | Harold deja el teléfono descolgado encima de la mesa, selevanta del sofá y se dirige hacia la ventana. | - |
 | **Escena 6** | **INT. SALÓN, CASA DE ARNOLD - NOCHE** | - | - | 
 | 6.1 | - | Arnold no parecia muy atento a la conversacion telefonica  | **Arnold** : *Harold? Estás ahí?* |
-| 6.2 | - | Arnold esboza una sonrisa y se re acomoda en el asiento | - |
+| 6.2 | - | Arnold esboza una sonrisa y se acomoda en el asiento | - |
 | 6.3 | - | Acto seguido, Arnold deja el teléfono descolgado sobre la mesa, mientras que silba una melodía. | 
 | **Escena 7** | **INT. SALÓN, CASA DE HAROLD - NOCHE** | - | - | 
+| 7.1 |- | Harold respira hondo, lentamente abre la ventana, apoya las manos en la repisa y asoma la cabeza. | **Harold** : *Maldita sea niñatos! Bajad el puto volumen! Me oís? Eh,tu! De que te ríes? Quieres que baje con el bastón? No me obligues a hacerlo!*|
+|**Escena 8** | **INT. SALÓN, CASA DE ARNOLD - NOCHE** | - | - |
+|8.1| - | Desde al otro lado del teléfono, Arnold, completamente ajeno a la situación, continúa silbando la melodía.| |
+|8.2| - |Se puede ver como Arnold esta revisando sus redes sociales en el móvil.| - |
+
