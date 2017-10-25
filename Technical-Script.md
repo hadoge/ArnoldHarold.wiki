@@ -6,8 +6,8 @@
 | **Escena 2** | INT. SALÓN, CASA DE HAROLD - NOCHE | - | - | 
 | 2.1 | Plano Medio | HAROLD (64), con ropa casual, sentado sobre un sofá, está mirando la tele.| Sonidos Televisión |
 | 2.2 | Plano Medio | Suena el teléfono. | Sonidos de televisión y teléfono. |
-| 2.3 | Plano detalle | Harold Silencia el televisor. | Suena el teléfono. |
-| 2.4 | Plano detalle | Harold Contesta al teléfono.  | Sonidos de teléfono.|
+| 2.3 | Plano detalle | Harold silencia el televisor. | Suena el teléfono. |
+| 2.4 | Plano detalle | Harold contesta al teléfono.  | Sonidos de teléfono.|
 | 2.5 | Primer plano | Harold se coloca el teléfono en la oreja | **Harold** : *Diga?* |
 | MONTAJE TELEFÓNICO | - | - | - |
 | 001 | - |  | |
