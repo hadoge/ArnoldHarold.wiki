@@ -22,4 +22,12 @@
 | 010 | - |  | **Harold** : *Que?​ ​Qué​ ​periódicos?​ ​De​ ​qué​ ​hablas?​ ​Yo​ ​decía​ ​que​ ​si​ ​es  por​ ​eso,​ ​que​ ​debimos​ ​dejar​ ​de​ ​ir​ ​al​ ​cine​ ​hace​ ​tiempo,  pero​ ​bueno.​ ​Si​ ​quieres,​ ​podemos​ ​ir​ ​al​ ​parque​ ​a​ ​pasar​ ​los  sábados,​ ​ya​ ​sabes,​ ​sentarse​ ​ahí,​ ​respirar​ ​hondo​ ​y​ ​sentir  la​ ​paz​ ​del​ ​ambiente,​ ​ser​ ​uno​ ​con​ ​la​ ​naturaleza.* |
 | 011 | - |  | **Arnold** : *Al​ ​parque?​ ​Y​ ​acabar​ ​mi​ ​vida​ ​yendo​ ​los​ ​sábados​ ​por​ ​la  tarde​ ​a​ ​darle​ ​de​ ​comer​ ​a​ ​las​ ​palomas?​ ​Las​ ​mismas​ ​palomas  que​ ​luego​ ​se​ ​cagan​ ​en​ ​mi​ ​cabeza​ ​y​ ​hacen​ ​esos​ ​ruidos​ ​tan  turbios​ ​por​ ​la​ ​noche?​ ​No​ ​me​ ​gustan​ ​las​ ​palomas​ ​Harold,​ ​y  ese​ ​movimiento​ ​que​ ​hacen​ ​con​ ​la​ ​cabeza​ ​me​ ​pone​ ​muy  nervioso,​ ​lo​ ​siento.* | 
 | 012 | - |  | **Harold** : *No​ ​te​ ​gustan​ ​las​ ​palomas,​ ​no​ ​te​ ​gustan​ ​los​ ​niños,​ ​no  quieres​ ​ir​ ​al​ ​parque,​ ​no​ ​quieres​ ​volver​ ​al​ ​cine… * |
-| 013 | - |  |
+| 013 | - |  | **Arnold** : * Acaso​ ​has​ ​escuchado​ ​algo​ ​de​ ​lo​ ​que​ ​te​ ​he​ ​dicho?​ ​Quiero​ ​ir  al​ ​cine​ ​pero​ ​con​ ​todo​ ​ese​ ​ambiente​ ​me​ ​pongo​ ​enfermo.  Estoy​ ​indignado.* |
+| 014 | - |  |
+| 014 | - |  | 
+| 014 | - |  | 
+| 014 | - |  | 
+| 014 | - |  | 
+| 014 | - |  | 
+| 014 | - |  | 
+| 014 | - |  | 
