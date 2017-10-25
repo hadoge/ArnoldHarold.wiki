@@ -9,10 +9,11 @@
 | 2.3 | Plano detalle | Harold silencia el televisor. | Suena el teléfono. |
 | 2.4 | Plano detalle | Harold contesta al teléfono.  | Sonidos de teléfono.|
 | 2.5 | Primer plano | Harold se coloca el teléfono en la oreja | **Harold** : *Diga?* |
-| MONTAJE TELEFÓNICO | - | - | - |
+| **MONTAJE TELEFÓNICO** | - | - | - |
 | 001 | Primer Plano | Arnold cabizbajo, con tono dramatico |**Arnold** : *Oye​ ​escúchame,​ ​esta...esta​ ​ha​ ​sido​ ​mi​ ​última​ ​vez​ ​en​ ​el  cine.​ ​No​ ​puedo​ ​más.* |
-| 002 | Primer Plano | Harold, preocupado habla frenéticamente | Qué?​ ​Qué​ ​te​ ​pasa​ ​Arnold?​ ​Estás​ ​bien?​ ​Es​ ​el​ ​corazón?​ ​Aquí  el​ ​que​ ​tiene​ ​el​ ​colesterol​ ​alto​ ​soy​ ​yo,​ ​así​ ​que​ ​nada​ ​de  morir​ ​el​ ​primero,eh?​ ​Mira...​ ​tomate​ ​las​ ​cosas​ ​con​ ​calma  vale?​ ​Todo​ ​saldrá​ ​bien,​ ​te​ ​lo​ ​prometo.​ ​Por​ ​cierto,​ ​el  libro​ ​de​ ​meditación​ ​que​ ​me​ ​regalaste​ ​me​ ​está​ ​yendo​ ​de  perlas!​ ​Estoy​ ​consiguiendo​ ​canalizar​ ​mi​ ​chakra!​ ​Me​ ​siento  como​ ​nuevo. |
-| 003 | - |  | | 
-| 004 | - |  | | 
-| 005 | - |  | | 
-| 006 | - |  | |  
+| 002 | Primer Plano | Harold, preocupado habla frenéticamente, aunque posteriormente le explica a Arnold lo fantastica que es la meditación. | **Harold** : *Qué?​ ​Qué​ ​te​ ​pasa​ ​Arnold?​ ​Estás​ ​bien?​ ​Es​ ​el​ ​corazón?​ ​Aquí  el​ ​que​ ​tiene​ ​el​ ​colesterol​ ​alto​ ​soy​ ​yo,​ ​así​ ​que​ ​nada​ ​de  morir​ ​el​ ​primero,eh?​ ​Mira...​ ​tomate​ ​las​ ​cosas​ ​con​ ​calma  vale?​ ​Todo​ ​saldrá​ ​bien,​ ​te​ ​lo​ ​prometo.​ ​Por​ ​cierto,​ ​el  libro​ ​de​ ​meditación​ ​que​ ​me​ ​regalaste​ ​me​ ​está​ ​yendo​ ​de  perlas!​ ​Estoy​ ​consiguiendo​ ​canalizar​ ​mi​ ​chakra!​ ​Me​ ​siento  como​ ​nuevo.* Es​ ​una​ ​sensación​ ​increíble,​ ​deberías​ ​probarlo,​ ​en​ ​serio.  |
+| 003 | Plano Medio | Arnold burlon, desarrolla el porque de su situación | **Arnold** : *Que?​ ​El​ ​libro​ ​ese?​ ​Pensaba​ ​que​ ​a​ ​estas​ ​alturas​ ​ya​ ​lo  habrías​ ​tirado…​ ​Mi​ ​corazón​ ​está​ ​bien,​ ​no​ ​seas​ ​dramático.  El​ ​problema​ ​son​ ​esos​ ​niños​ ​Harold,​ ​esos​ ​malditos​ ​niños.* | 
+| 004 | - |  |**Harold** : *Ah,​ ​Uf!...​ ​Que​ ​niños?​ ​Que​ ​les​ ​pasa​ ​a​ ​los​ ​niños?* | 
+| 005 | - |  |**Arnold** : *Acaso​ ​no​ ​los​ ​has​ ​visto?​ ​Como​ ​has​ ​podido​ ​pasarlo​ ​por​ ​alto?  He​ ​de​ ​hacer​ ​algo​ ​al​ ​respecto…* | 
+| 006 | - |  |**Harold** : *No,​ ​no​ ​he​ ​visto​ ​nada​ ​inusual.​ ​Que​ ​ha​ ​pasado?​ ​Y​ ​como​ ​que  tienes​ ​que​ ​hacer​ ​algo​ ​al​ ​respecto,​ ​acabas​ ​de​ ​decir​ ​que​ ​no  volverías​ ​al​ ​cine.* |
+| 007 | - |  | **Arnold** : *Son​ ​el​ ​enemigo,​ ​Harold…​ ​Ya​ ​no​ ​son​ ​lo​ ​que​ ​eran,​ ​ahora​ ​sus  mentes​ ​están​ ​subyugadas​ ​a​ ​esas​ ​pequeñas​ ​máquinas.​ ​No  tienen​ ​respeto​ ​por​ ​nada,​ ​ni​ ​nadie.​ ​Esas​ ​pantallas​ ​les  abstraen​ ​de​ ​la​ ​realidad​ ​y​ ​solo​ ​responden​ ​ante​ ​videos​ ​de  “yutuf”.​ ​Encima​ ​cuando​ ​no​ ​están​ ​con​ ​el​ ​móvil,​ ​van​ ​por​ ​ahi  riendose​ ​de​ ​todo​ ​el​ ​mundo​ ​y​ ​dando​ ​saltos​ ​sin​ ​tener​ ​en  cuenta​ ​a​ ​la​ ​gente​ ​de​ ​nuestra​ ​edad!*|  
