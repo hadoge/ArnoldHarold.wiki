@@ -2,7 +2,7 @@
 | Escena / Plano   | Encuadre / Movimiento              | Acción | Audio |
 | :----------------: |:----------------------------------:|:---:     | :---:   |
 | **Escena 1**   | **INT. SALÓN, CASA DE ARNOLD - NOCHE** | - | - |
-|   1.1          | PMC, normal, Pedestal-Up| ARNOLD (62), con ropa casual, sentado sobre un sofá, sujeta con la mano izquierda el teléfono fijo, a través del cual está realizando una llamada. La camara empieza en los pies del personaje y va subiendo progresivamente hasta situarse a la altura de la cara.| **SFX** : Sonido Teléfono |
+|   1.1          | PMC, normal, Pedestal-Up| ARNOLD (62), con ropa casual, sentado sobre un sofá, sujeta con la mano izquierda el teléfono fijo, a través del cual está realizando una llamada. La camara empieza en los pies del personaje y va subiendo progresivamente hasta situarse a la altura de la cara.| **SFX** : Sonido teléfono y algunos sonidos provenientes del exterior. |
 | **Escena 2** | **INT. SALÓN, CASA DE HAROLD - NOCHE** | - | - | 
 | 2.1 | Plano Medio | HAROLD (64), con ropa casual, sentado sobre un sofá, está mirando la tele.| Sonidos Televisión |
 | 2.2 | Plano Medio | Suena el teléfono. | Sonidos de televisión y teléfono. |
