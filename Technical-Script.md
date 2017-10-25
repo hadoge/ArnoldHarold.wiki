@@ -12,7 +12,7 @@
 | **MONTAJE TELEFÓNICO** | - | - | - |
 | 001 | Primer Plano | Arnold cabizbajo, con tono dramatico |**Arnold** : *Oye​ ​escúchame,​ ​esta...esta​ ​ha​ ​sido​ ​mi​ ​última​ ​vez​ ​en​ ​el  cine.​ ​No​ ​puedo​ ​más.* |
 | 002 | Primer Plano | Harold, preocupado habla frenéticamente, aunque posteriormente le explica a Arnold lo fantastica que es la meditación. | **Harold** : *Qué?​ ​Qué​ ​te​ ​pasa​ ​Arnold?​ ​Estás​ ​bien?​ ​Es​ ​el​ ​corazón?​ ​Aquí  el​ ​que​ ​tiene​ ​el​ ​colesterol​ ​alto​ ​soy​ ​yo,​ ​así​ ​que​ ​nada​ ​de  morir​ ​el​ ​primero,eh?​ ​Mira...​ ​tomate​ ​las​ ​cosas​ ​con​ ​calma  vale?​ ​Todo​ ​saldrá​ ​bien,​ ​te​ ​lo​ ​prometo.​ ​Por​ ​cierto,​ ​el  libro​ ​de​ ​meditación​ ​que​ ​me​ ​regalaste​ ​me​ ​está​ ​yendo​ ​de  perlas!​ ​Estoy​ ​consiguiendo​ ​canalizar​ ​mi​ ​chakra!​ ​Me​ ​siento  como​ ​nuevo.* Es​ ​una​ ​sensación​ ​increíble,​ ​deberías​ ​probarlo,​ ​en​ ​serio.  |
-| 003 | Plano Medio | Arnold burlon, desarrolla el porque de su situación | **Arnold** : *Que?​ ​El​ ​libro​ ​ese?​ ​Pensaba​ ​que​ ​a​ ​estas​ ​alturas​ ​ya​ ​lo  habrías​ ​tirado…​ ​Mi​ ​corazón​ ​está​ ​bien,​ ​no​ ​seas​ ​dramático.  El​ ​problema​ ​son​ ​esos​ ​niños​ ​Harold,​ ​esos​ ​malditos​ ​niños.* | 
+| 003 | Plano Medio | Arnold burlon, desarrolla el porqué de su situación | **Arnold** : *Que?​ ​El​ ​libro​ ​ese?​ ​Pensaba​ ​que​ ​a​ ​estas​ ​alturas​ ​ya​ ​lo  habrías​ ​tirado…​ ​Mi​ ​corazón​ ​está​ ​bien,​ ​no​ ​seas​ ​dramático.  El​ ​problema​ ​son​ ​esos​ ​niños​ ​Harold,​ ​esos​ ​malditos​ ​niños.* | 
 | 004 | - |  |**Harold** : *Ah,​ ​Uf!...​ ​Que​ ​niños?​ ​Que​ ​les​ ​pasa​ ​a​ ​los​ ​niños?* | 
 | 005 | - |  |**Arnold** : *Acaso​ ​no​ ​los​ ​has​ ​visto?​ ​Como​ ​has​ ​podido​ ​pasarlo​ ​por​ ​alto?  He​ ​de​ ​hacer​ ​algo​ ​al​ ​respecto…* | 
 | 006 | - |  |**Harold** : *No,​ ​no​ ​he​ ​visto​ ​nada​ ​inusual.​ ​Que​ ​ha​ ​pasado?​ ​Y​ ​como​ ​que  tienes​ ​que​ ​hacer​ ​algo​ ​al​ ​respecto,​ ​acabas​ ​de​ ​decir​ ​que​ ​no  volverías​ ​al​ ​cine.* |
@@ -23,17 +23,20 @@
 | 011 | - |  | **Arnold** : *Al​ ​parque?​ ​Y​ ​acabar​ ​mi​ ​vida​ ​yendo​ ​los​ ​sábados​ ​por​ ​la  tarde​ ​a​ ​darle​ ​de​ ​comer​ ​a​ ​las​ ​palomas?​ ​Las​ ​mismas​ ​palomas  que​ ​luego​ ​se​ ​cagan​ ​en​ ​mi​ ​cabeza​ ​y​ ​hacen​ ​esos​ ​ruidos​ ​tan  turbios​ ​por​ ​la​ ​noche?​ ​No​ ​me​ ​gustan​ ​las​ ​palomas​ ​Harold,​ ​y  ese​ ​movimiento​ ​que​ ​hacen​ ​con​ ​la​ ​cabeza​ ​me​ ​pone​ ​muy  nervioso,​ ​lo​ ​siento.* | 
 | 012 | - |  | **Harold** : *No​ ​te​ ​gustan​ ​las​ ​palomas,​ ​no​ ​te​ ​gustan​ ​los​ ​niños,​ ​no  quieres​ ​ir​ ​al​ ​parque,​ ​no​ ​quieres​ ​volver​ ​al​ ​cine…* |
 | 013 | - |  | **Arnold** : *Acaso​ ​has​ ​escuchado​ ​algo​ ​de​ ​lo​ ​que​ ​te​ ​he​ ​dicho?​ ​Quiero​ ​ir  al​ ​cine​ ​pero​ ​con​ ​todo​ ​ese​ ​ambiente​ ​me​ ​pongo​ ​enfermo.  Estoy​ ​indignado. Los​ ​ambientes​ ​públicos​ ​me​ ​repelen​ ​Harold,​ ​no​ ​se​ ​cuanto  tiempo​ ​mas​ ​podre​ ​soportar​ ​a​ ​esta​ ​gente.* |
-| 014 | - |  | **Harold** : *Da​ ​gracias​ ​que​ ​ellos​ ​te​ ​soportan​ ​a​ ​ti,​ ​Arnold.​ ​Tienes​ ​que  cambiar​ ​tu​ ​forma​ ​de​ ​ver​ ​las​ ​cosas.​ ​No​ ​todo​ ​es​ ​tan​ ​malo  como​ ​piensas…​ ​Ademas,​ ​solo​ ​son​ ​críos​ ​Arnold.​ ​No...no​ ​podemos​ ​culparlos​ ​por​ ​ser​ ​jóvenes​ ​risueños​ ​que​ ​solo  buscan​ ​divertirse!... Me​ ​disculpas​ ​un​ ​momento?* |
-| **FIN DEL MONTAJE TELEFONICO** | - | - | 
+| 014 | - |  | **Harold** : *Da​ ​gracias​ ​que​ ​ellos​ ​te​ ​soportan​ ​a​ ​ti,​ ​Arnold.​ ​Tienes​ ​que  cambiar​ ​tu​ ​forma​ ​de​ ​ver​ ​las​ ​cosas.​ ​No​ ​todo​ ​es​ ​tan​ ​malo  como​ ​piensas…​ ​Ademas,​ ​solo​ ​son​ ​críos​ ​Arnold.​ ​No...* |
+| **FIN DEL MONTAJE TELEFÓNICO** | - | - | 
 | **Escena 3** | **INT.​ ​SALÓN,​ ​CASA​ ​DE​ ​HAROLD​ ​-​ ​NOCHE**| - | - |
-| 3.1 | - |Se​ ​escuchan​ ​ruidos​ ​y​ ​risas​ ​que​ ​provienen​ ​de​ ​fuera. | **Harold** : *...No​ ​podemos​ ​culparlos​ ​por​ ​ser​ ​jóvenes​ ​risueños​ ​que​ ​solo  buscan​ ​divertirse!...* |
-| 3.2 | - |  |
-| 015 | - |  | **Arnold** : *Uh​ ​huh...claro.* |
-| 016 | - |  |
-| 017 | - |  | 
-| 018 | - |  | 
-| 019 | - |  | 
-| 020 | - |  | 
-| 021 | - |  |
-| 022 | - |  | 
-| 023 | - |  | 
+| 3.1 | - |Se​ ​escuchan​ ​ruidos​ ​y​ ​risas​ ​que​ ​provienen​ ​de​ ​fuera y Harold mira hacia la ventana un poco mosqueado. | **Harold** : *...No​ ​podemos​ ​culparlos​ ​por​ ​ser​ ​jóvenes​ ​risueños​ ​que​ ​solo  buscan​ ​divertirse!...* |
+| 3.2 | - |Los ruidos y las risas incrementan. Harold gira la cabeza
+dirigiendo la mirada a la ventana a la vez que frunce el ceño.  | **Harold** : *Arnold, me disculpas un momento?*|
+| **Escena 4** | **INT. SALÓN, CASA DE ARNOLD - NOCHE** | - | - |
+| 4.1 | - |  |**Arnold** : *Ahá...eh...claro.* |
+| **Escena 5** | **INT. SALÓN, CASA DE HAROLD - NOCHE** | - | - | 
+| 5.1 | - | Harold deja el teléfono descolgado encima de la mesa, se
+levanta del sofá y se dirige hacia la ventana. | - |
+| **Escena 6** | **INT. SALÓN, CASA DE ARNOLD - NOCHE** | - | - | 
+| 6.1 | - | Arnold no parecia muy atento a la conversacion telefonica  | **Arnold** : *Harold? Estás ahí?* |
+| 6.2 | - | Arnold esboza una sonrisa y se re acomoda en el asiento | - |
+| 6.3 | - | Acto seguido, Arnold deja el teléfono
+descolgado sobre la mesa, mientras que silba una melodía. | 
+| **Escena 7** | **INT. SALÓN, CASA DE HAROLD - NOCHE** | - | - | 
