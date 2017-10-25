@@ -24,6 +24,10 @@
 | 012 | - |  | **Harold** : *No​ ​te​ ​gustan​ ​las​ ​palomas,​ ​no​ ​te​ ​gustan​ ​los​ ​niños,​ ​no  quieres​ ​ir​ ​al​ ​parque,​ ​no​ ​quieres​ ​volver​ ​al​ ​cine…* |
 | 013 | - |  | **Arnold** : *Acaso​ ​has​ ​escuchado​ ​algo​ ​de​ ​lo​ ​que​ ​te​ ​he​ ​dicho?​ ​Quiero​ ​ir  al​ ​cine​ ​pero​ ​con​ ​todo​ ​ese​ ​ambiente​ ​me​ ​pongo​ ​enfermo.  Estoy​ ​indignado. Los​ ​ambientes​ ​públicos​ ​me​ ​repelen​ ​Harold,​ ​no​ ​se​ ​cuanto  tiempo​ ​mas​ ​podre​ ​soportar​ ​a​ ​esta​ ​gente.* |
 | 014 | - |  | **Harold** : *Da​ ​gracias​ ​que​ ​ellos​ ​te​ ​soportan​ ​a​ ​ti,​ ​Arnold.​ ​Tienes​ ​que  cambiar​ ​tu​ ​forma​ ​de​ ​ver​ ​las​ ​cosas.​ ​No​ ​todo​ ​es​ ​tan​ ​malo  como​ ​piensas…​ ​Ademas,​ ​solo​ ​son​ ​críos​ ​Arnold.​ ​No...no​ ​podemos​ ​culparlos​ ​por​ ​ser​ ​jóvenes​ ​risueños​ ​que​ ​solo  buscan​ ​divertirse!... Me​ ​disculpas​ ​un​ ​momento?* |
+| **FIN DEL MONTAJE TELEFONICO** | - | - | 
+| **Escena 3** | **INT.​ ​SALÓN,​ ​CASA​ ​DE​ ​HAROLD​ ​-​ ​NOCHE**| - | - |
+| 3.1 | - |Se​ ​escuchan​ ​ruidos​ ​y​ ​risas​ ​que​ ​provienen​ ​de​ ​fuera. | **Harold** : *...No​ ​podemos​ ​culparlos​ ​por​ ​ser​ ​jóvenes​ ​risueños​ ​que​ ​solo  buscan​ ​divertirse!...* |
+| 3.2 | - |  |
 | 015 | - |  | **Arnold** : *Uh​ ​huh...claro.* |
 | 016 | - |  |
 | 017 | - |  | 
