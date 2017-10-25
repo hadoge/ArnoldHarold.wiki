@@ -24,10 +24,12 @@
 | 012 | - |  | **Harold** : *No​ ​te​ ​gustan​ ​las​ ​palomas,​ ​no​ ​te​ ​gustan​ ​los​ ​niños,​ ​no  quieres​ ​ir​ ​al​ ​parque,​ ​no​ ​quieres​ ​volver​ ​al​ ​cine… * |
 | 013 | - |  | **Arnold** : * Acaso​ ​has​ ​escuchado​ ​algo​ ​de​ ​lo​ ​que​ ​te​ ​he​ ​dicho?​ ​Quiero​ ​ir  al​ ​cine​ ​pero​ ​con​ ​todo​ ​ese​ ​ambiente​ ​me​ ​pongo​ ​enfermo.  Estoy​ ​indignado.* |
 | 014 | - |  |
-| 014 | - |  | 
-| 014 | - |  | 
-| 014 | - |  | 
-| 014 | - |  | 
-| 014 | - |  | 
-| 014 | - |  | 
-| 014 | - |  | 
+| 015 | - |  | 
+| 016 | - |  | 
+| 017 | - |  | 
+| 018 | - |  | 
+| 019 | - |  | 
+| 020 | - |  | 
+| 021 | - |  |
+| 022 | - |  | 
+| 023 | - |  | 
