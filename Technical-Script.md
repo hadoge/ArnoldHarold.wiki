@@ -6,3 +6,9 @@
 | **Escena 2** | INT. SALÓN, CASA DE HAROLD - NOCHE |  |  | 
 | 2.1 | - | HAROLD (64), con ropa casual, sentado sobre un sofá, está mirando la tele. Suena el teléfono. Harold silencia el televisor, y contesta la llamada.|  |
 | MONTAJE TELEFÓNICO | - | - | - |
+| 001 | - |  | |
+| 002 | - |  | |
+| 003 | - |  | | 
+| 004 | - |  | | 
+| 005 | - |  | | 
+| 006 | - |  | |  
