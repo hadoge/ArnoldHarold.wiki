@@ -4,10 +4,10 @@
 | **Escena 1**   | **INT. SALÓN, CASA DE ARNOLD - NOCHE** | - | - |
 |   1.1          | PMC, normal, Pedestal-Up| ARNOLD (62), con ropa casual, sentado sobre un sofá, sujeta con la mano izquierda el teléfono fijo, a través del cual está realizando una llamada. La cámara empieza en los pies del personaje y va subiendo progresivamente hasta situarse a la altura de la cara.| **SFX** : Sonido teléfono y algunos sonidos provenientes del exterior. |
 | **Escena 2** | **INT. SALÓN, CASA DE HAROLD - NOCHE** | - | - | 
-| 2.1 | PMC, normal, fija | HAROLD (64), con ropa casual, sentado sobre un sofá, está mirando la tele y suena el teléfono. Harold agarra el mando de la tele y levanta el brazo.| **SFX** : Sonidos Televisión y de teléfono |
-| 2.2 | PD, normal, frontal, fija | Harold silencia el televisor. Plano detalle de la mano del personaje en el momento que aprieta el botón para silenciar el televisor. |**SFX** Suena el teléfono. |
-| 2.3 | PD, picado, fija | Harold contesta al teléfono. Plano detalle de la mano agarrando el teléfono.  |**SFX** Sonidos de teléfono.|
-| 2.4 | PM, normal, fija  | Harold se coloca el teléfono en la oreja y contesta a la llamada. |**SFX** **Harold** : *Diga?* |
+| 2.1 | PMC, normal, fija | HAROLD (64), con ropa casual, sentado sobre un sofá, está mirando la tele y suena el teléfono. Harold agarra el mando de la tele y levanta el brazo.| **SFX** : Sonidos de la televisión y del teléfono |
+| 2.2 | PD, normal, frontal, fija | Harold silencia el televisor. Plano detalle de la mano del personaje en el momento que aprieta el botón para silenciar el televisor. |**SFX** : Sonidos de teléfono. |
+| 2.3 | PD, picado, fija | Harold contesta al teléfono. Plano detalle de la mano agarrando el teléfono.  |**SFX** : Sonidos de teléfono.|
+| 2.4 | PM, normal, fija  | Harold se coloca el teléfono en la oreja y contesta a la llamada. |**SFX** : Sonidos de ambientales de exterior. **Harold** : *Diga?* |
 | **MONTAJE TELEFÓNICO** | - | - | - |
 | 001 | Primer Plano | Arnold cabizbajo, con tono dramatico |**SFX** **Arnold** : *Oye​ ​escúchame,​ ​esta...esta​ ​ha​ ​sido​ ​mi​ ​última​ ​vez​ ​en​ ​el  cine.​ ​No​ ​puedo​ ​más.* |
 | 002 | Primer Plano | Harold, preocupado habla frenéticamente, aunque posteriormente le explica a Arnold lo fantastica que es la meditación. | **SFX** **Harold** : *Qué?​ ​Qué​ ​te​ ​pasa​ ​Arnold?​ ​Estás​ ​bien?​ ​Es​ ​el​ ​corazón?​ ​Aquí  el​ ​que​ ​tiene​ ​el​ ​colesterol​ ​alto​ ​soy​ ​yo,​ ​así​ ​que​ ​nada​ ​de  morir​ ​el​ ​primero,eh?​ ​Mira...​ ​tomate​ ​las​ ​cosas​ ​con​ ​calma  vale?​ ​Todo​ ​saldrá​ ​bien,​ ​te​ ​lo​ ​prometo.​ ​Por​ ​cierto,​ ​el  libro​ ​de​ ​meditación​ ​que​ ​me​ ​regalaste​ ​me​ ​está​ ​yendo​ ​de  perlas!​ ​Estoy​ ​consiguiendo​ ​canalizar​ ​mi​ ​chakra!​ ​Me​ ​siento  como​ ​nuevo.* Es​ ​una​ ​sensación​ ​increíble,​ ​deberías​ ​probarlo,​ ​en​ ​serio.  |
