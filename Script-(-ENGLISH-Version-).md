@@ -3,11 +3,11 @@ Arnold y Harold
 
 1. INT. LIVING ROOM, ARNOLD’S HOUSE - NIGHT
 
-ARNOLD (62), wearing casual clothes, seated on the couch,holds a corded phone with his right hand, with which he is making a call.
+ARNOLD (62), wearing casual clothes, seated on the couch, holds a corded phone with his right hand, with which he is making a call.
 
 2. INT. LIVING ROOM, HAROLD’S HOUSE - NIGHT
 
-HAROLD (64), wearing casual clothes, seated on the couch,is watching TV. The phone rings. Harold mutes the TV, and then he answers the call.
+HAROLD (64), wearing casual clothes, seated on the couch, is watching TV. The phone rings. Harold mutes the TV, and then he answers the call.
 
 		HAROLD
 
