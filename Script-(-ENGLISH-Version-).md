@@ -3,7 +3,7 @@ Arnold y Harold
 
 1. INT. LIVING ROOM, ARNOLD’S HOUSE - NIGHT
 
-ARNOLD (62), wearing casual clothes, seated on the couch,holds a corded phone with his right hand, with which he is making a call with.
+ARNOLD (62), wearing casual clothes, seated on the couch,holds a corded phone with his right hand, with which he is making a call.
 
 2. INT. LIVING ROOM, HAROLD’S HOUSE - NIGHT
 
@@ -19,20 +19,20 @@ PHONE ASSEMBLY
 
 		(dramatic)
 
-Hey, listen to me, this...this was the last time i go to the movies. I can’t take it no more.
+Hey, listen to me, this...this was the last time I’m going to the movies. I can’t take it no more.
 
 		HAROLD
 
 		(worried)
 
-What? What’s happening Arnold? Are you alright? Is it the heart? I’m the one here who has high on cholesterol, so don’t you even think about dying first, uh? Look... take it easy, okay? Everything's gonna be alright, i promise. By the way, the meditation book that you gave me is working well! I’m actually taking control of my chakra! I’m feeling reborned. 
+What? What’s happening Arnold? Are you alright? Is it your heart? I’m the one here who has high cholesterol, so don’t you even think about dying first, uh? Look... take it easy, okay? Everything's gonna be alright, I promise. By the way, the meditation book that you gave me was a great help! I’m actually taking control of my chakra! I’m feeling reborn. 
 
-(Harold inspires deeply, gradually drawing a smile on the face)
+(Harold inhales deeply, gradually drawing a smile on his face)
 It’s an amazing feeling, you should try it, seriously.
 
 ARNOLD
 
-What? You mean, that book? I thought that by now you would have gotten rid of it… My heart it’s okay, don’t be so dramatic. The problem are those kids Harold, those damn kids.
+What? You mean, that book? I thought that by now you would have gotten rid of it… My heart is okay, don’t be so dramatic. The problem is those kids Harold, those damn kids.
 
 	HAROLD
 
@@ -40,31 +40,31 @@ What? You mean, that book? I thought that by now you would have gotten rid of it
 
 		ARNOLD
 
-How did you not seem them? How could you missed it? I have to do something about it...
+How did you not see them? How could you have missed it? I have to do something about it...
 
 		HAROLD
 
-No, no i didn’t saw nothing unusual. What happened? And what do you want to do? You  already said that you are never going to the movies again.
+No, no I didn’t see anything unusual. What happened? And what do you want to do? You  already said that you are never going to the movies again.
 	
 ARNOLD	
 
-They are the enemy, Harold… They aren’t what they used to be, now their minds are being controlled by those little creepy machines. They don’t respect nothing and nobody. Those screens abstract them from reality and they only respond to “yutuv” videos. Even when they are not watching them mobiles, they are fooling around, laughing at everyone who cross their path, and giving no fucks about old men like us.
+They are the enemy, Harold… They aren’t what they used to be. Now their minds are being controlled by those little creepy machines. They don’t respect nothing or nobody. Those screens abstract them from reality and they only respond to “yutuv” videos. Even when they are not watching them mobiles, they are fooling around, laughing at everyone who crosses their path, and giving no fucks about old men like us.
 
 	HAROLD
 
-Okay listen, the best way to solve this problem is leaving your mind in blank and transform all that rage into positive thinking, because if it was for that, we should have marched away a long time ago, Arnold.
+Okay listen, the best way to solve this problem is to leave your mind blank and transform all that rage into positive thinking, because if it was for that, we would have marched away a long time ago, Arnold.
 
 ARNOLD
 
-Yes, a march! We could make a complain, start a movement... reach the newspapers!
+Yes, a march! We could make a complain, start a movement... reach out to the newspapers!
 
 HAROLD
 
-What? Newspapers? What are you talking about? I said that if it was for that, we should stop going to the movies a long time ago, but nevermind. If you want we can go to the park on saturdays, you know breath deeply and feel the peace from the ambience, be one with the nature.
+What? Newspapers? What are you talking about? I said that if it wasn’t for that, we would have stopped going to the movies a long time ago, but nevermind. If you want we can go to the park on Saturdays, you know breath deeply and feel the peace from the ambience, be one with nature.
 
 		ARNOLD
 
-To the park? And end my life going on saturdays afternoon  throwing food to the pigeons? The same pigeons that later shit on my head and make those creepy noises at night? I don’t like pigeons Harold, and these moves they do with the head make me so nervous, sorry, but i can’t.
+To the park? And end my life going on Saturday afternoons  throwing food to the pigeons? The same pigeons that later shit on my head and make those creepy noises at night? I don’t like pigeons Harold, and the way they move their head makes me so nervous, sorry, but I can’t.
 
 	HAROLD
 
@@ -72,15 +72,15 @@ You don’t like pigeons, you don’t like the kids, you don’t want to go to t
 
 	ARNOLD
 
-Did you heard what i just said? I want to go to the movies but this situation it’s making me sick. I’m angry.
+Did you hear what I just said? I want to go to the movies but this situation is making me sick. I’m angry.
 
 (dramatic) 
 
-Public sites are rejecting me Harold, i don’t know how much time i can keep standing this people.
+Public spaces are rejecting me Harold, I don’t know how much time I can keep putting up with these people.
 
 HAROLD
 
-Thank god that they keep standing you, Arnold. You have to change the way you see things. Life it’s not that bad… Besides, they are just childs Arnold. We…
+Thank god that they keep putting up with you, Arnold. You have to change the way you see things. Life is not that bad… Besides, they are just children Arnold. We…
 
 3. INT. LIVING ROOM, ARNOLD’S HOUSE - NIGHT
 
@@ -90,7 +90,7 @@ Noises and laughter come from outside the window.
 
 ...We can make them feel guilty for being young smiling kids searching for some fun!...
 
-Noises and laughters increase. Harold turns his head putting his look to the window at the same time he frowns.
+Noises and laughter increase. Harold turns his head pointing his gaze towards the window at the same time he frowns.
 
 	HAROLD
 
@@ -104,7 +104,7 @@ Arnold, can you wait for a minute?
 
 5. INT. LIVING ROOM, ARNOLD’S HOUSE - NIGHT
 
-Harold leaves the phone hanged out over the table, he stands up and goes to the window.
+Harold leaves the phone hung up on the table, he stands up and goes to the window.
 
 6. INT. LIVING ROOM, ARNOLD’S HOUSE - NIGHT
 
@@ -112,23 +112,23 @@ Harold leaves the phone hanged out over the table, he stands up and goes to the 
 
 Harold? Are you there?
 
-Arnold draws a smile on his face at the same time that is leaving the phone hanged out over the table and then, he starts whistle a melody.
+Arnold draws a smile on his face at the same time that he is leaving the phone hung up on the table and then, he starts to whistle a melody.
  
 
 
 7. INT. LIVING ROOM, ARNOLD’S HOUSE - NIGHT
 
-Harold breathes deeply, slowly opens the window and puts out the head.
+Harold breathes deeply, slowly opens the window and puts his head out.
 
 	HAROLD
 	
 	(rage)
 
-Dammit little kids! Turn down the fucking volume!! You heard me? Hey, you! Who are you laughing at? You want me to go downstairs with the walking stick? Don’t make me do it!
+Dammit little kids! Turn down the fucking volume!! You hear me? Hey, you! Who are you laughing at? Do you want me to come downstairs with my walking stick? Don’t make me do it!
 
 8. INT. LIVING ROOM, ARNOLD’S HOUSE - NIGHT
 
-On the other side of the phone, Arnold, completely alienated to the situation, keeps whistling the melody, while he revises his social media on the phone.
+On the other side of the phone, Arnold, completely alienated from the situation, keeps whistling the melody, while he revises his social media on his phone.
 
 FADE TO BLACK
 
