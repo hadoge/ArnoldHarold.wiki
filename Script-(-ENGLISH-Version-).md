@@ -133,5 +133,3 @@ On the other side of the phone, Arnold, completely alienated from the situation,
 FADE TO BLACK
 
 END
-
-Roses are <span style="color:red">red</span>, violets are <span style="color:blue">blue</span>.
