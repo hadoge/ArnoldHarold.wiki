@@ -133,3 +133,5 @@ On the other side of the phone, Arnold, completely alienated from the situation,
 FADE TO BLACK
 
 END
+
+<span style="color:blue">some *This is Blue italic.* text</span>
