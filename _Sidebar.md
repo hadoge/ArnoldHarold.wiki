@@ -1,6 +1,6 @@
 ### INDEX
 ***
-####SCRIPTS
+#### SCRIPTS
 
 * [Original Script](Original-Script)
 * [Script (English Version)](Script-ENGLISH-VERSION)
