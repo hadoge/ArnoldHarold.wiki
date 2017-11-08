@@ -1,5 +1,5 @@
 ### INDEX
 ***
 * [Original Script](Original-Script)
-* [Script](ENGLISH-Version)
+* [Script (English Version)](ENGLISH-Version)
 * [Technical Script](Technical-Script)
