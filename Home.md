@@ -1,5 +1,3 @@
-# Arnold and Harold
-
 ![](https://github.com/hadoge/ArnoldHarold/blob/master/WikiResources/ah_letters.png)
 
 ### Synopsis
