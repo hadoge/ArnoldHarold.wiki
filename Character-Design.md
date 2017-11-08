@@ -1,4 +1,4 @@
-### Character Design
+### Face/Head
 
 Both characters, (Arnold and Harold) have almost the same appearence, but they can be recognized by their nose, hair and clothing.
 
