@@ -1,5 +1,3 @@
-### INDEX
-***
 ##### Scripts
 
 * [Original Script](Original-Script)
