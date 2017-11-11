@@ -29,7 +29,7 @@
 | **Escena 4** | **INT. SALÓN, CASA DE ARNOLD - NOCHE** | - | - |
 | 4.1 | PP, contrapicado, 3/4 derecha, fija | Arnold no tiene pinta de estar prestando mucha atención y se limita a asentir. |**SFX** Sonidos del ambiente exterior. **Arnold** : *Ahá...eh...claro.* |
 | **Escena 5** | **INT. SALÓN, CASA DE HAROLD - NOCHE** | - | - | 
-| 5.1 | PG, contrapicado, 3/4 izquierda, fija | Harold deja el teléfono descolgado encima de la mesa, se levanta del sofá y se dirige hacia la ventana. | **SFX** : Sonidos del ambiente exterior y risas de niños |
+| 5.1 | PG, contrapicado, fija | Harold deja el teléfono descolgado encima de la mesa, se levanta del sofá y se dirige hacia la ventana. | **SFX** : Sonidos del ambiente exterior y risas de niños |
 | **Escena 6** | **INT. SALÓN, CASA DE ARNOLD - NOCHE** | - | - | 
 | 6.1 | PMC, normal, fija | Arnold recapacita tarde y intenta retomar la conversación al darse cuenta de que nadie habla. Poco despues esboza una sonrisa y se acomoda en el asiento a la vez que separa el teléfono de su oreja, como si le estuviera molestando en algo. |**SFX** : Sonidos del ambiente exterior **Arnold** : *Harold? Estás ahí?* |
 | 6.2 | PD, normal, fija| Acto seguido, Arnold deja el teléfono descolgado sobre la mesa, mientras que silba una melodía. | **SFX** : Sonidos del ambiente exterior, Arnold silbando. | 
