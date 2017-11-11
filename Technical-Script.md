@@ -27,16 +27,16 @@
 | **Escena 3** | **INT.​ ​SALÓN,​ ​CASA​ ​DE​ ​HAROLD​ ​-​ ​NOCHE**| - | - |
 | 3.1 | PE, picado, zoom-in | Harold mantiene la cabeza con la mirada puesta en la ventana a la vez que frunce el ceño. Sin dejar de mirar la ventana esta vez, habla con Arnold. La camara se acerca muy pausadamente a la cara de Harold |**SFX** Sonidos del ambiente exterior. **Harold** (resoplando) : *Arnold, me disculpas un momento?* |
 | **Escena 4** | **INT. SALÓN, CASA DE ARNOLD - NOCHE** | - | - |
-| 4.1 | PP, contrapicado, 3/4 izquierda, fija | Arnold no tiene pinta de estar prestando mucha atención y se limita a asentir. |**SFX** Sonidos del ambiente exterior. **Arnold** : *Ahá...eh...claro.* |
+| 4.1 | PP, contrapicado, 3/4 derecha, fija | Arnold no tiene pinta de estar prestando mucha atención y se limita a asentir. |**SFX** Sonidos del ambiente exterior. **Arnold** : *Ahá...eh...claro.* |
 | **Escena 5** | **INT. SALÓN, CASA DE HAROLD - NOCHE** | - | - | 
-| 5.1 | PG, contrapicado, 3/4 derecha, fija | Harold deja el teléfono descolgado encima de la mesa, se levanta del sofá y se dirige hacia la ventana. | **SFX** : Sonidos del ambiente exterior y risas de niños |
+| 5.1 | PG, contrapicado, 3/4 izquierda, fija | Harold deja el teléfono descolgado encima de la mesa, se levanta del sofá y se dirige hacia la ventana. | **SFX** : Sonidos del ambiente exterior y risas de niños |
 | **Escena 6** | **INT. SALÓN, CASA DE ARNOLD - NOCHE** | - | - | 
 | 6.1 | PMC, normal, fija | Arnold recapacita tarde y intenta retomar la conversación al darse cuenta de que nadie habla. Poco despues esboza una sonrisa y se acomoda en el asiento a la vez que separa el teléfono de su oreja, como si le estuviera molestando en algo. |**SFX** : Sonidos del ambiente exterior **Arnold** : *Harold? Estás ahí?* |
 | 6.2 | PD, normal, fija| Acto seguido, Arnold deja el teléfono descolgado sobre la mesa, mientras que silba una melodía. | **SFX** : Sonidos del ambiente exterior, Arnold silbando. | 
 | **Escena 7** | **INT. SALÓN, CASA DE HAROLD - NOCHE** | - | - | 
 | 7.1 | PMC, normal, De espaldas, fija | Harold respira hondo, lentamente abre la ventana, apoya las manos en la repisa y asoma la cabeza. |**SFX** : Sonidos provenientes del exterior y risas de niños **Harold** : *Maldita sea niñatos! Bajad el puto volumen! Me oís? Eh,tu! De que te ríes? Quieres que baje con el bastón? No me obligues a hacerlo!*|
 |**Escena 8** | **INT. SALÓN, CASA DE ARNOLD - NOCHE** | - | - |
-|8.1| PP, contrapicado, 3/4 izquierda, fija | Desde al otro lado del teléfono, Arnold, completamente ajeno a la situación, continúa silbando la melodía.| **SFX** : Gritos que provienen del teléfono a un volumen poco audible, sonidos del ambiente exterior, Arnold silbando.|
+|8.1| PP, contrapicado, 3/4 derecha, fija | Desde al otro lado del teléfono, Arnold, completamente ajeno a la situación, continúa silbando la melodía.| **SFX** : Gritos que provienen del teléfono a un volumen poco audible, sonidos del ambiente exterior, Arnold silbando.|
 |8.2| PD, picado, fija |Se puede ver como Arnold esta revisando sus redes sociales en el móvil.| **SFX** : Empieza a sonar la música de créditos progresivamente. |
 |**FIN**|
 
