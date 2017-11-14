@@ -7,3 +7,7 @@ Both characters, (Arnold and Harold) have almost the same appearence, but they c
 ### Dress Style Design
 
 ![](https://github.com/hadoge/ArnoldHarold/blob/master/WikiResources/concept_clothing.png)
+
+### Environment Design
+
+![](https://github.com/hadoge/ArnoldHarold/blob/master/WikiResources/concept_character_anatomy.png)
