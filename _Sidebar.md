@@ -9,6 +9,7 @@
 ##### Concept
 
 * [Character Design](Character-Design)
+* [Enviroment Design](Enviroment-Design)
 
 ##### Storyboard
 
