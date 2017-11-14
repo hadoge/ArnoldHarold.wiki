@@ -10,4 +10,4 @@ Both characters, (Arnold and Harold) have almost the same appearence, but they c
 
 ### Environment Design
 
-![](https://github.com/hadoge/ArnoldHarold/blob/master/WikiResources/concept_character_anatomy.png)
+![](https://github.com/hadoge/ArnoldHarold/blob/master/ConceptArt/concept_character_anatomy.png)
