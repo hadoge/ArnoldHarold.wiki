@@ -17,7 +17,7 @@ La totalidad de los ambientes son los salones de cada personaje.
 
 Started from a render in Maya with basic geometry objects, just to get a quick view of how the objects will be displayed and distributed with some basic lightening. Kind of brainstorming.
 
-Here's one of the first ideas that i liked.
+This was one of the first ideas.
 
 ----------------------------------------------------------------
 
@@ -25,7 +25,7 @@ Here's one of the first ideas that i liked.
 
 Empezando a partir de un render en Maya con geometría básica, solo para tener una pequeña idea de la distribución de los objetos y de como se van a ver con una iluminación básica. Una especie de lluvia de ideas.
 
-Aquí están una de las primeras ideas que me gustaron.
+Esta fue una de las primeras ideas.
 
 ![](https://github.com/hadoge/ArnoldHarold/blob/master/ConceptArt/concept_boxes_hab.png)
 
