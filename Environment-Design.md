@@ -31,7 +31,19 @@ Aquí están una de las primeras ideas que me gustaron.
 
 ### RENDER + PHOTOSHOP
 
-Then i decided to make some changes, i kept working on it until i got something i liked. Then i take the render to photoshop and started painting over it. 
+[ENG]
+
+Then i decided to make some changes, i kept working on it until i got something i liked, to get a proper idea. Then i take the render to Photoshop and started painting over it. 
+
+That's how the concepts look like.
+
+---------------------------------------------------
+
+[ESP]
+
+Entonces decidí hacer algunos cambios, y seguí trabajando hasta que conseguí un resultado que me gustara realmente, para tener una idea un poco mas solida. Entonces lleve el render a Photoshop y empecé a pintar por encima.
+
+Así es como se ven los concepts.
 
 ![](https://github.com/hadoge/ArnoldHarold/blob/master/ConceptArt/concept_hab_arnold.png)
 
