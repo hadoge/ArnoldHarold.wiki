@@ -4,6 +4,8 @@
 
 The whole environments are suposed to be the living rooms of each character.
 
+-----------------------------------------
+
 [ESP]
 
 La totalidad de los ambientes son los salones de cada personaje. 
