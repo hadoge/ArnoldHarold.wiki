@@ -41,7 +41,7 @@ That's how the concepts look like.
 
 [ESP]
 
-Entonces fue hora de hacer algunos cambios, seguir trabajando hasta que se consiguió un resultado que se viera mas atractiva, para tener una idea un poco mas solida. Después, se exporto el render a Photoshop para pintarlo y hacer algunos ajustes de colores.
+Entonces fue hora de hacer algunos cambios, seguir trabajando hasta que se consiguió un resultado que se viera mas atractivo, para tener una idea un poco mas sólida. Después, se exporto el render a Photoshop para pintarlo y hacer algunos ajustes de colores.
 
 Así es como se ven los concepts.
 
