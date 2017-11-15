@@ -1,4 +1,4 @@
-### Face / Cara
+### FACE / CARA
 
 [ENG]
 
@@ -19,11 +19,20 @@ Ambos personajes, (Arnold y Harold) tienen prácticamente la misma apariencia, p
 
 
 
-### Dress Style Design
+### DRESS STYLE DESIGN / DISEÑO DE LA INDUMENTARIA
+
+[ENG]
+
+Here i have some dress concepts for both characters. Searching for this "retired" look, the idea was that the characters show the viewer their past or life experience that the characters have been through by having those typical "souvenir t-shirts" as casual clothing.
+
+-----------------------------------------------
+
+[ESP]
+
+Aquí muestro algunos concepts de la indumentaria para ambos personajes. Buscando esa apariencia de "retirado", la idea era que los personajes mostrasen al espectador el pasado o la experiencia de vida que han tenido llevando estas típicas " camisetas de souvenir" a modo de ropa casual.
 
 ![](https://github.com/hadoge/ArnoldHarold/blob/master/WikiResources/concept_clothing.png)
 
-Here i have some dress concepts for both characters.
 
 ### Character Anatomy
 
