@@ -33,7 +33,7 @@ Aquí están una de las primeras ideas que me gustaron.
 
 [ENG]
 
-Then i decided to make some changes, i kept working on it until i got something i liked, to get a proper idea. Then i take the render to Photoshop and started painting over it. 
+Then was time to make some changes, kept working on it until the final result looks more atractive, getting a proper idea. Then the render was taken to Photoshop to paint it and adjust some colors.
 
 That's how the concepts look like.
 
@@ -41,7 +41,7 @@ That's how the concepts look like.
 
 [ESP]
 
-Entonces decidí hacer algunos cambios, y seguí trabajando hasta que conseguí un resultado que me gustara realmente, para tener una idea un poco mas solida. Entonces lleve el render a Photoshop y empecé a pintar por encima.
+Entonces fue hora de hacer algunos cambios, seguir trabajando hasta que se consiguió un resultado que se viera mas atractiva, para tener una idea un poco mas solida. Después, se exporto el render a Photoshop para pintarlo y hacer algunos ajustes de colores.
 
 Así es como se ven los concepts.
 
