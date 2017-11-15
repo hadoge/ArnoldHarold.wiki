@@ -16,7 +16,19 @@ Ambos personajes, (Arnold y Harold) tienen prácticamente la misma apariencia, p
 
 ![](https://github.com/hadoge/ArnoldHarold/blob/master/WikiResources/concept_ah_head_def.png)
 
+### CHARACTER ANATOMY / ANATOMÍA DEL PERSONAJE
 
+[ENG]
+
+In the same way that was realized the searching of references for making the face concepts, the style and look was defined for the anatomy of the characters.
+
+-----------------------------------------------
+
+[ESP]
+
+De la misma manera que fue realizada la búsqueda de referencias para hacer los concepts de la cara de los personajes, se definió el estilo y apariencia de la anatomía de los personajes.
+
+![](https://github.com/hadoge/ArnoldHarold/blob/master/ConceptArt/concept_character_anatomy.png)
 
 
 ### DRESS STYLE DESIGN / DISEÑO DE LA INDUMENTARIA
@@ -32,18 +44,3 @@ Here are some dress concepts for both characters. Searching for this "retired" l
 Aquí se muestran algunos concepts de la indumentaria para ambos personajes. Buscando esa apariencia de "retirado", la idea era que los personajes mostrasen al espectador el pasado o la experiencia de vida que han tenido llevando estas típicas " camisetas de souvenir" a modo de ropa casual.
 
 ![](https://github.com/hadoge/ArnoldHarold/blob/master/WikiResources/concept_clothing.png)
-
-
-### CHARACTER ANATOMY / ANATOMÍA DEL PERSONAJE
-
-[ENG]
-
-In the same way that was realized the searching of references for making the face concepts, the style and look was defined for the anatomy of the characters.
-
------------------------------------------------
-
-[ESP]
-
-De la misma manera que fue realizada la búsqueda de referencias para hacer los concepts de la cara de los personajes, se definió el estilo y apariencia de la anatomía de los personajes.
-
-![](https://github.com/hadoge/ArnoldHarold/blob/master/ConceptArt/concept_character_anatomy.png)
