@@ -36,6 +36,8 @@ Aquí se muestran algunos concepts de la indumentaria para ambos personajes. Bus
 
 ### Character Anatomy
 
-De la misma manera que 
+In the same way that was realized the searching of references for making the face concepts, the style and look was defined for the anatomy of the characters.
+
+De la misma manera que fue realizada la búsqueda de referencias para hacer los concepts de la cara de los personajes, se definió el estilo y apariencia de la anatomía de los personajes.
 
 ![](https://github.com/hadoge/ArnoldHarold/blob/master/ConceptArt/concept_character_anatomy.png)
