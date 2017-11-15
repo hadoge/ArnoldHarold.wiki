@@ -34,7 +34,7 @@ Aquí se muestran algunos concepts de la indumentaria para ambos personajes. Bus
 ![](https://github.com/hadoge/ArnoldHarold/blob/master/WikiResources/concept_clothing.png)
 
 
-### Character Anatomy
+### CHARACTER ANATOMY / ANATOMÍA DEL PERSONAJE
 
 [ENG]
 
