@@ -1,4 +1,4 @@
-### Face/Head
+### Face / Cara
 
 ![](https://github.com/hadoge/ArnoldHarold/blob/master/WikiResources/concept_ah_head_def.png)
 
