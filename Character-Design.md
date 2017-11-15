@@ -36,7 +36,13 @@ Aquí se muestran algunos concepts de la indumentaria para ambos personajes. Bus
 
 ### Character Anatomy
 
+[ENG]
+
 In the same way that was realized the searching of references for making the face concepts, the style and look was defined for the anatomy of the characters.
+
+-----------------------------------------------
+
+[ESP]
 
 De la misma manera que fue realizada la búsqueda de referencias para hacer los concepts de la cara de los personajes, se definió el estilo y apariencia de la anatomía de los personajes.
 
