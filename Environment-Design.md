@@ -1,4 +1,15 @@
-### FIRST RENDERS
+### CONTEXT
+
+[ENG]
+
+The whole environments are suposed to be the living rooms of each character.
+
+[ESP]
+
+La totalidad de los ambientes son los salones de cada personaje. 
+
+
+### FIRST RENDERS / PRIMEROS RENDERS
 
 [ENG]
 
@@ -16,6 +27,9 @@ Aquí están una de las primeras ideas que me gustaron.
 
 ![](https://github.com/hadoge/ArnoldHarold/blob/master/ConceptArt/concept_boxes_hab.png)
 
+### RENDER + PHOTOSHOP
+
+Then i decided to make some changes, i kept working on it until i got something i liked. Then i take the render to photoshop and started painting over it. 
 
 ![](https://github.com/hadoge/ArnoldHarold/blob/master/ConceptArt/concept_hab_arnold.png)
 
