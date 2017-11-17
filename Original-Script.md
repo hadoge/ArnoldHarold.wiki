@@ -129,7 +129,7 @@ Harold se encuentra frente a la ventana del salón. Respira hondo, la abre lenta
 
 Maldita sea niñatos! Bajad el puto volumen! Me oís? Eh, tu! De que te ríes? Quieres que baje con el bastón? No me obligues a hacerlo!
 
-8. INT. SALÓN, CASA DE ARNOLD - NOCHE
+6. INT. SALÓN, CASA DE ARNOLD - NOCHE
 
 Desde al otro lado del teléfono, Arnold, completamente ajeno a la situación, continúa silbando la melodía, mientras revisa sus redes sociales en el móvil.
 
