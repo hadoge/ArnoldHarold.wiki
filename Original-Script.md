@@ -1,19 +1,20 @@
 Arnold y Harold
 
 
-1. INT. SALÓN, CASA DE ARNOLD - NOCHE
 
-ARNOLD (62), con ropa casual, sentado sobre un sofá, sujeta con la mano izquierda el teléfono fijo, a través del cual está realizando una llamada.
-
-2. INT. SALÓN, CASA DE HAROLD - NOCHE
+1. INT. SALÓN, CASA DE HAROLD - NOCHE
 
 HAROLD (64), con ropa casual, sentado sobre un sofá, está mirando la tele. Suena el teléfono. Harold silencia el televisor, y contesta la llamada.
 
 		HAROLD
 
 	Diga?
-	
-MONTAJE TELEFÓNICO	
+
+2. INT. SALÓN, CASA DE ARNOLD - NOCHE
+
+ARNOLD (62), con ropa casual, sentado sobre un sofá, sujeta con la mano derecha el teléfono fijo, a través del cual está manteniendo una conversación con Harold.
+
+MONTAJE TELEFÓNICO
 
 		ARNOLD
 
@@ -101,15 +102,15 @@ Arnold, me disculpas un momento?
 
 4. INT. SALÓN, CASA DE ARNOLD - NOCHE
 
+Arnold se limita a asentir.
+
 	ARNOLD
-	
+
+	(Despistado)
+
 	Ahá...eh...claro.
 
-5. INT. SALÓN, CASA DE HAROLD - NOCHE
-
-Harold deja el teléfono descolgado encima de la mesa, se levanta del sofá y se dirige hacia la ventana.
-
-6. INT. SALÓN, CASA DE ARNOLD - NOCHE
+Arnold actúa como si no hubiera oído el comentario.
 
 	ARNOLD
 
@@ -118,16 +119,15 @@ Harold? Estás ahí?
 Arnold esboza una sonrisa a la vez que deja el teléfono descolgado sobre la mesa, mientras que silba una melodía.
  
 
+5. INT. SALÓN, CASA DE HAROLD - NOCHE
 
-7. INT. SALÓN, CASA DE HAROLD - NOCHE
-
-Harold respira hondo, lentamente abre la ventana y asoma la cabeza.
+Harold se encuentra frente a la ventana del salón. Respira hondo, la abre lentamente y asoma la cabeza.
 
 	HAROLD
 	
 	(iracundo)
 
-Maldita sea niñatos! Bajad el puto volumen! Me oís? Eh, tu! De que te ries? Quieres que baje con el bastón? No me obligues a hacerlo!
+Maldita sea niñatos! Bajad el puto volumen! Me oís? Eh, tu! De que te ríes? Quieres que baje con el bastón? No me obligues a hacerlo!
 
 8. INT. SALÓN, CASA DE ARNOLD - NOCHE
 
