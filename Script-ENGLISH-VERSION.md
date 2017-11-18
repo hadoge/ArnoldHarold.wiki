@@ -1,25 +1,26 @@
 Arnold y Harold
 
 
-1. INT. LIVING ROOM, ARNOLD’S HOUSE - NIGHT
 
-ARNOLD (62), wearing casual clothes, seated on the couch, holds a corded phone with his right hand, with which he is making a call.
-
-2. INT. LIVING ROOM, HAROLD’S HOUSE - NIGHT
+1. INT. LIVING ROOM, HAROLD’S HOUSE - NIGHT
 
 HAROLD (64), wearing casual clothes, seated on the couch, is watching TV. The phone rings. Harold mutes the TV, and then he answers the call.
 
 		HAROLD
 
 	Hello?
-	
-PHONE ASSEMBLY	
 
-		ARNOLD
+2. INT. LIVING ROOM, ARNOLD’S HOUSE - NIGHT
+
+ARNOLD (62), wearing casual clothes, seated on the couch, holds a corded phone with his right hand, with which he is talking with Harold.
+
+ARNOLD
 
 		(dramatic)
 
 Hey, listen to me, this...this was the last time I’m going to the movies. I can’t take it no more.
+
+PHONE ASSEMBLY
 
 		HAROLD
 
@@ -98,27 +99,27 @@ Arnold, can you wait for a minute?
 
 4. INT. LIVING ROOM, ARNOLD’S HOUSE - NIGHT
 
+Arnold just agrees.
+
 	ARNOLD
 	
 	Ahá...eh...sure.
 
-5. INT. LIVING ROOM, ARNOLD’S HOUSE - NIGHT
-
-Harold leaves the phone hung up on the table, he stands up and goes to the window.
-
-6. INT. LIVING ROOM, ARNOLD’S HOUSE - NIGHT
+Arnold acts like he had not heard Harold’s words.
 
 	ARNOLD
 
 Harold? Are you there?
 
 Arnold draws a smile on his face at the same time that he is leaving the phone hung up on the table and then, he starts to whistle a melody.
+
+
  
 
 
-7. INT. LIVING ROOM, ARNOLD’S HOUSE - NIGHT
+5. INT. LIVING ROOM, ARNOLD’S HOUSE - NIGHT
 
-Harold breathes deeply, slowly opens the window and puts his head out.
+Harold is standing in front of the living room’s window. Breathes deeply, slowly opens the window and puts his head out.
 
 	HAROLD
 	
@@ -126,7 +127,7 @@ Harold breathes deeply, slowly opens the window and puts his head out.
 
 Dammit little kids! Turn down the fucking volume!! You hear me? Hey, you! Who are you laughing at? Do you want me to come downstairs with my walking stick? Don’t make me do it!
 
-8. INT. LIVING ROOM, ARNOLD’S HOUSE - NIGHT
+6. INT. LIVING ROOM, ARNOLD’S HOUSE - NIGHT
 
 On the other side of the phone, Arnold, completely alienated from the situation, keeps whistling the melody, while he revises his social media on his phone.
 
