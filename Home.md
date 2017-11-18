@@ -4,11 +4,11 @@
 
 [ENG]
 
-"Arnold and Harold" it's a short animated film where two old men argue through a telephone about the actual society, and their own problems.
+"Arnold and Harold" it's a short animated film where two old men argue through a telephone about the actual society and their own problems.
 
 [ESP]
 
-"Arnold y Harold" es un cortometraje de animación 3D donde dos ancianos debaten a través de un teléfono acerca de la sociedad actual, y sus propios problemas.
+"Arnold y Harold" es un cortometraje de animación 3D en el cual dos ancianos debaten a través de un teléfono acerca de la sociedad actual y sus propios problemas.
 
 ### Contact
 
